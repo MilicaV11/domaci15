@@ -1,0 +1,71 @@
+* {
+	margin: 0px;
+	padding: 0px;
+}
+
+.orderForm {
+	width: 300px;
+	margin: 50px auto;
+}
+
+.orderForm div {
+	margin-bottom: 20px;
+}
+
+.orderForm label {
+	font-size: 17px;
+}
+
+.orderForm input,
+.orderForm select {
+	width: 100%;
+	padding: 7px;
+	font-size: 13px;
+	border: 1px solid black;
+	border-radius: 4px;
+}
+
+.radioGroup label {
+	display: flex;
+	text-align: center;
+	margin-left: 80px;
+	font-size: 15px;
+}
+.radioGroup input {
+	width: auto;
+	margin-right: 8px;
+}
+.radioGroup p {
+	text-align: center;
+	margin-top: 20px;
+}
+.radioGroup {
+	font-size: 18px;
+}
+
+.checkbox label {
+	display: inline-flex;
+	align-items: center;
+}
+.checkbox input {
+	width: auto;
+	margin-right: 8px;
+}
+
+@media only screen and (min-width: 641px) and (max-width: 1023px) {
+	.orderForm {
+		width: 30%;
+	}
+	.radioGroup label {
+		margin-left: 40px;
+	}
+}
+
+@media only screen and (max-width: 640px) {
+	.orderForm {
+		width: 60%;
+	}
+	.radioGroup label {
+		margin-left: 40px;
+	}
+}
